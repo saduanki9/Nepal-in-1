@@ -130,6 +130,8 @@ After that, every change to `site/` on `main` goes live by itself within a minut
 1. **Health check** (`scripts/check.mjs`): valid data, every tab wired up and listed in the Menu, no script errors.
 2. **Browser check** (`scripts/browser-check.mjs`): at four screen sizes, every feature must open from the Menu, from its tab, from a direct link and from the Start page, show content, and not scroll sideways.
 
+If GitHub briefly cannot find the uploaded site package (an intermittent GitHub fault, "No artifacts named github-pages"), the deploy waits 30 seconds and tries once more.
+
 **Visitors always get the newest version.** The deploy stamps a version into the page and writes `version.json`. If a phone is holding an older cached copy, the page reloads itself once when opened; if a new version is published while the page is open, it offers a "Refresh" button. To publish again by hand, open the **Actions** tab, pick **Deploy site** and tap **Run workflow**.
 
 ## Roadmap

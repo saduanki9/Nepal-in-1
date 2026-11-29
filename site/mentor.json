@@ -431,7 +431,7 @@
   }
  ],
  "sectors": {
-  "as_of": "2026-11-22",
+  "as_of": "2026-11-29",
   "note": "Sector guides show what it takes to start and the key public numbers. They give no profit estimate, because profit depends on the exact product, place and owner. Registration steps are summarised from official offices and advisers' guides; check the current rules and fees with the office before you apply.",
   "items": [
    {
@@ -1008,10 +1008,10 @@
     "numbers": [
      {
       "label": "NEPSE, FY 2083/84 so far",
-      "value": "Up 0.9%",
-      "note": "2,621.29 on 20 November 2026, from 2,597.80 at the start of the fiscal year",
-      "source_name": "Kathmandu Post: NEPSE week of 17 to 20 November 2026",
-      "source_url": "https://kathmandupost.com/money/2026/11/21/nepse-loses-ground-as-trading-slows-and-investors-favour-select-stocks"
+      "value": "Up 1.2%",
+      "note": "2,628.17 on 27 November 2026, from 2,597.80 at the start of the fiscal year",
+      "source_name": "Kathmandu Post: NEPSE week of 23 to 27 November 2026",
+      "source_url": "https://kathmandupost.com/money/2026/11/28/nepse-turnover-jumps-59-percent-but-index-makes-modest-gain"
      },
      {
       "label": "NEPSE, FY 2082/83",
@@ -1035,8 +1035,8 @@
     "tab_label": "Open the NEPSE tab",
     "sources": [
      {
-      "name": "Kathmandu Post: NEPSE week of 17 to 20 November 2026",
-      "url": "https://kathmandupost.com/money/2026/11/21/nepse-loses-ground-as-trading-slows-and-investors-favour-select-stocks"
+      "name": "Kathmandu Post: NEPSE week of 23 to 27 November 2026",
+      "url": "https://kathmandupost.com/money/2026/11/28/nepse-turnover-jumps-59-percent-but-index-makes-modest-gain"
      }
     ]
    },
@@ -1082,7 +1082,7 @@
   ]
  },
  "growth": {
-  "as_of": "2026-11-22",
+  "as_of": "2026-11-29",
   "note": "Ranked by how strongly the latest official figures point to growth. These are directions to explore, not profit estimates.",
   "items": [
    {
@@ -1236,13 +1236,13 @@
     "level": "caution",
     "sector": "investing",
     "name": "Shares",
-    "value": "+0.9%",
-    "label": "NEPSE so far in FY 2083/84 (2,621.29 on 20 November), after −7.05% in FY 2082/83",
+    "value": "+1.2%",
+    "label": "NEPSE so far in FY 2083/84 (2,628.17 on 27 November), after −7.05% in FY 2082/83",
     "ideas": [
      "Treat shares as long-term saving"
     ],
-    "source_name": "Kathmandu Post: NEPSE week of 17 to 20 November 2026",
-    "source_url": "https://kathmandupost.com/money/2026/11/21/nepse-loses-ground-as-trading-slows-and-investors-favour-select-stocks"
+    "source_name": "Kathmandu Post: NEPSE week of 23 to 27 November 2026",
+    "source_url": "https://kathmandupost.com/money/2026/11/28/nepse-turnover-jumps-59-percent-but-index-makes-modest-gain"
    }
   ]
  },

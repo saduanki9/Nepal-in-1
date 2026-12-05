@@ -10,8 +10,8 @@ Nepal in 1 is a public website, kept separate from any personal dashboard. Every
 |---|---|
 | **Start here** | The front page: Nepal's growing sectors ranked by official figures (key number, ways in, money to start where published, and a link to each sector guide), then every sourced way to start ranked by money, a budget box that marks what fits, and links to every feature. Small farm businesses are in the Mentor |
 | **Today in Nepal** | The day's key stories from across the country, filterable by topic, each with why it matters |
-| **My builds** | A personal project board for each visitor: add a build, move it from Idea to Launched, track tasks, notes and a target month |
-| **Mentor** | Where to build in Nepal: a **Sector of the week** (a new growing sector every Sunday), the growth table ranking sectors by the latest official figures, and 14 sector guides with key numbers, official steps and risks. At the end, a closed **Small farm businesses** section holds seven farm businesses with published Nepal cost and profit studies (beekeeping, bananas, tunnel tomatoes, broilers, carp ponds, ginger, goats), sized to any budget, with one tap to add one to My builds |
+| **My builds** | A personal plan board for each visitor. **Add from the Mentor** turns any Mentor pick (sector of the week, a sector guide, a way to start with its cost, a growing area or a small farm business) into a build: its first steps become tasks, and its key figures, risks and sources are saved with it, with a link back to the latest guide. Every Mentor card and Start page card has the same **Add to My builds** button. Each build has a stage from Idea to Launched, priority, money to start, target month, tasks with progress, and notes; the page sums builds, progress, tasks done and money to start. Board or list view, search and sort. **Download backup** and **Restore from backup** move builds to another phone |
+| **Mentor** | Where to build in Nepal: a **Sector of the week** (a new growing sector every Sunday), the growth table ranking sectors by the latest official figures, and 14 sector guides with key numbers, official steps and risks. At the end, a closed **Small farm businesses** section holds seven farm businesses with published Nepal cost and profit studies (beekeeping, bananas, tunnel tomatoes, broilers, carp ponds, ginger, goats), sized to any budget, with one tap to add one to My builds. Every sector guide and growing-sector card can be added to My builds too |
 | **Business** | Business opportunities open now (loans, subsidies, grants, training, tenders, trade fairs, share issues, each with its deadline and source), key indicators, company news and upcoming business dates. The Start page shows the three closing soonest |
 | **NEPSE** | Index chart (1M / 3M / all), sector moves, top gainers, losers and most traded, a fundamentals watchlist for banks, IPOs and share issues |
 | **Screener** | Every listed NEPSE share (about 280 shares plus mutual funds and promoter shares) with price, today's change, P/E, P/B, ROE, dividend yield, 52-week range, one-year return and market cap. Filter by sector, search and limits, use ready-made screens (value, dividend payers, high ROE, near 52-week low or high, large companies, today's gainers), sort any column and download the results as CSV. Each share carries rule-based **signals** (cheaper or pricier than its sector, strong ROE, pays 3%+ dividend, above or below its 120-day average, loss-making, thin book value, near its 52-week low or high), with a filter and a plain explanation of every rule. Each share also has a **technical rating** (Strong bullish to Strong bearish) from standard trading indicators: price against its 20-, 50- and 200-day averages, the 50/200-day trend and golden or death crosses, MACD (12, 26, 9) and crossovers, RSI (14) and 10-day momentum, plus volume surges, with technical screens (oversold, overbought, MACD crossover, golden or death cross, above 50- and 200-day, volume surge). Signals and ratings describe the figures and price trend; they are deliberately not buy or sell calls |
@@ -27,7 +27,9 @@ Light and dark mode follow the device setting.
 
 **Visitor counting:** [GoatCounter](https://www.goatcounter.com) counts visits and tab views anonymously, with no cookies and no names. The numbers are at https://nepalin1.goatcounter.com (sign in with the owner's account).
 
-**Where builds are saved:** only in the visitor's own browser, on that device. The site has no accounts and no server, so nobody else can see them, they don't follow the visitor to another device, and clearing the browser's data removes them. The calculator remembers its inputs the same way.
+**Where builds are saved:** only in the visitor's own browser, on that device. The site has no accounts and no server, so nobody else can see them, and clearing the browser's data removes them. To keep them or move them to another device, the visitor downloads a backup file and restores it there; a restored file is checked field by field (unknown fields dropped, text kept as text, only https links kept). The calculator remembers its inputs the same way.
+
+**Accessibility of My builds:** each card opens from a real button (Enter or tap anywhere on the card), board columns are headed sections, the list view is a captioned table, the detail sheet keeps keyboard focus inside it until closed with Escape or Close and then returns focus to where it was, task checkboxes have labels, controls are at least 38 px tall on touch screens, and secondary text meets the 4.5:1 contrast minimum in light and dark mode. On phones the stages stack top to bottom instead of scrolling sideways. The browser check adds Mentor picks to My builds at four screen sizes before every publish.
 
 ## How it's built
 
@@ -137,11 +139,10 @@ If GitHub briefly cannot find the uploaded site package (an intermittent GitHub 
 ## Roadmap
 
 1. **Grow the mentor:** add more businesses with solid Nepal figures, and recheck prices each year.
-2. **Back up and move builds.** Export builds to a file and import them on another device.
-3. **A custom domain,** such as a `.com.np` address, in place of the `github.io` one.
-4. **Nepali language.** A नेपाली / English switch.
-5. **More of Nepal:** weather and air quality by city, exchange rates, gold and silver prices, a festival and holiday calendar, a province-by-province view.
-6. **Share cards.** A one-tap image of the day's NEPSE close or top story, for Facebook, Viber and X.
+2. **A custom domain,** such as a `.com.np` address, in place of the `github.io` one.
+3. **Nepali language.** A नेपाली / English switch.
+4. **More of Nepal:** weather and air quality by city, exchange rates, gold and silver prices, a festival and holiday calendar, a province-by-province view.
+5. **Share cards.** A one-tap image of the day's NEPSE close or top story, for Facebook, Viber and X.
 
 ## Disclaimer
 

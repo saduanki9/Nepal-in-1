@@ -147,6 +147,35 @@ for (const size of SIZES) {
   const unlinked = tabs.filter((t) => t !== 'start' && !reached.has(t));
   if (unlinked.length) fail('the Start page has no link to: ' + unlinked.join(', '));
 
+  // 5. My builds with builds in it: Mentor picks can be added (from a Mentor card and from the picker),
+  //    each opens with its tasks, and the page still fits the screen with big enough controls.
+  const nBuilds = () => page.evaluate(() => Number(document.getElementById('n-builds').textContent));
+  await open('mentor');
+  const addGuide = page.locator('#sector-body button', { hasText: 'Add to My builds' }).first();
+  if (!(await addGuide.count())) fail('the Mentor sector guides have no "Add to My builds" button');
+  else { await addGuide.click(); await page.waitForTimeout(250); if ((await nBuilds()) !== 1) fail('adding a sector guide from the Mentor did not make a build'); }
+  await page.evaluate(() => document.getElementById('tab-builds').click());
+  await page.waitForTimeout(200);
+  await page.click('#from-mentor'); await page.waitForTimeout(350);
+  const picks = await page.locator('#sheet .pk').count();
+  if (picks < 5) fail('"Add from the Mentor" lists only ' + picks + ' picks');
+  const addPick = page.locator('#sheet .pk button', { hasText: 'Add to My builds' }).first();
+  if (await addPick.count()) { await addPick.click(); await page.waitForTimeout(250); if ((await nBuilds()) !== 2) fail('adding a pick from "Add from the Mentor" did not make a build'); }
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+  if (await page.locator('#sheet').isVisible()) fail('Escape did not close the sheet');
+  await checkView('builds', 'with builds in it');
+  if ((await page.locator('#builds-body .card').count()) !== 2) fail('My builds does not show the 2 added builds');
+  if (size.width < 900) {
+    const small = await page.evaluate(() => [...document.querySelectorAll('#v-builds button, #v-builds select, #v-builds input:not([type=checkbox]):not([type=file])')]
+      .filter((e) => e.offsetParent && !e.closest('table')).filter((e) => e.getBoundingClientRect().height < 38)
+      .map((e) => (e.className || e.tagName).toString().split(' ')[0] + ' ' + Math.round(e.getBoundingClientRect().height) + 'px'));
+    if (small.length) fail('My builds (with builds) has controls too small to tap: ' + [...new Set(small)].slice(0, 5).join(', '));
+  }
+  await page.locator('#builds-body .card-open').first().click(); await page.waitForTimeout(350);
+  if (!(await page.locator('#sheet').isVisible())) fail('a build card does not open');
+  else if (!(await page.locator('#sheet .task').count())) fail('a build added from the Mentor has no tasks');
+  await page.keyboard.press('Escape'); await page.waitForTimeout(300);
+
   await ctx.close();
   console.log((failures.some((f) => f.startsWith(size.name + ' (')) ? 'FAIL ' : 'ok   ') + size.name + ' (' + size.width + 'px): ' + tabs.length + ' features checked');
 }

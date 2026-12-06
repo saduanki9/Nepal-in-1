@@ -40,6 +40,14 @@ jobs:
           S="${{ github.event.schedule }}"
           today=$(TZ=Asia/Kathmandu date +%F)
           stored() { python3 -c "import json,sys; print(json.load(open('site/screener.json')).get(sys.argv[1], ''))" "$1"; }
+          # GitHub can start a scheduled run many hours late. One that lands while NEPSE is trading
+          # (Monday to Friday, 11 am to 3 pm Nepal time) would store prices from the middle of a session,
+          # so it stops here; that day's 4:05 pm run (or its backup) stores the close.
+          hm=$(TZ=Asia/Kathmandu date +%H%M); dow=$(TZ=Asia/Kathmandu date +%u)
+          if [ -n "$S" ] && [ "$dow" -le 5 ] && [ "$hm" -ge 1045 ] && [ "$hm" -lt 1515 ]; then
+            echo "GitHub started this scheduled run late, while NEPSE is trading; the 4:05 pm run stores today's close."
+            echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           # GitHub sometimes skips a scheduled run, so each slot has a later backup run.
           # The backup stops here when today's update is already stored.
           if { [ "$S" = "10 13 * * 1-5" ] && [ "$(stored as_of)" = "$today" ]; } || { [ "$S" = "50 5 * * 6" ] && [ "$(stored fund_as_of)" = "$today" ]; }; then

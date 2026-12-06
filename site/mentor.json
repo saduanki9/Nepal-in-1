@@ -431,7 +431,7 @@
   }
  ],
  "sectors": {
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-06",
   "note": "Sector guides show what it takes to start and the key public numbers. They give no profit estimate, because profit depends on the exact product, place and owner. Registration steps are summarised from official offices and advisers' guides; check the current rules and fees with the office before you apply.",
   "items": [
    {
@@ -651,11 +651,11 @@
     "summary": "Homestays, guiding, trekking agencies, hotels and restaurants. Arrivals are back above one million a year, but the season and a few big markets decide the year.",
     "numbers": [
      {
-      "label": "Foreign tourists, January to October 2026",
-      "value": "9,98,734",
-      "note": "Our sum of the monthly Nepal Tourism Board counts; October was the busiest month at 1,32,814, up 3.4%",
-      "source_name": "Rising Nepal: October 2026 tourist arrivals (Nepal Tourism Board)",
-      "source_url": "https://risingnepaldaily.com/news/88375"
+      "label": "Foreign tourists, January to November 2026",
+      "value": "11,22,742",
+      "note": "Up 5.9% from 10,60,269 a year earlier; November brought 1,24,008, up 6.4%, with India again the largest market",
+      "source_name": "OnlineKhabar: tourist arrivals to November 2026 (Nepal Tourism Board)",
+      "source_url": "https://english.onlinekhabar.com/nepal-receives-1-12-million-tourists.html"
      },
      {
       "label": "Tourism income, first three months of FY 2083/84",
@@ -682,12 +682,12 @@
       "url": "https://tourism.gov.np/"
      },
      {
-      "name": "Rising Nepal: October 2026 tourist arrivals (Nepal Tourism Board)",
-      "url": "https://risingnepaldaily.com/news/88375"
-     },
-     {
       "name": "Nepal Rastra Bank: macroeconomic situation, three months of 2026/27",
       "url": "https://www.nrb.org.np/red/current-macroeconomic-and-financial-situation-english-based-on-three-months-data-of-2026-27/"
+     },
+     {
+      "name": "OnlineKhabar: tourist arrivals to November 2026 (Nepal Tourism Board)",
+      "url": "https://english.onlinekhabar.com/nepal-receives-1-12-million-tourists.html"
      }
     ]
    },
@@ -930,11 +930,11 @@
       "source_url": "https://risingnepaldaily.com/news/87148"
      },
      {
-      "label": "Electricity exports, first three months of FY 2083/84",
-      "value": "Rs 16.15 arba",
-      "note": "Rs 5.93 arba in Ashoj alone, up from Rs 4.96 arba a year earlier; FY 2025/26 was a record Rs 29.3 arba",
-      "source_name": "Rising Nepal: electricity exports in Ashoj (NEA)",
-      "source_url": "https://risingnepaldaily.com/news/88042"
+      "label": "Electricity exports, first four months of FY 2083/84",
+      "value": "Rs 20.48 arba",
+      "note": "Up 14.3% from Rs 17.93 arba a year earlier, despite floods; FY 2025/26 was a record Rs 29.31 arba",
+      "source_name": "Kathmandu Post: electricity exports in the first four months of FY 2026/27 (NEA)",
+      "source_url": "https://kathmandupost.com/money/2026/11/29/despite-floods-nepal-exported-electricity-worth-rs20-48-billion-in-four-months"
      }
     ],
     "start": [
@@ -955,8 +955,8 @@
       "url": "https://risingnepaldaily.com/news/87148"
      },
      {
-      "name": "Rising Nepal: electricity exports in Ashoj (NEA)",
-      "url": "https://risingnepaldaily.com/news/88042"
+      "name": "Kathmandu Post: electricity exports in the first four months of FY 2026/27 (NEA)",
+      "url": "https://kathmandupost.com/money/2026/11/29/despite-floods-nepal-exported-electricity-worth-rs20-48-billion-in-four-months"
      }
     ]
    },
@@ -1008,10 +1008,10 @@
     "numbers": [
      {
       "label": "NEPSE, FY 2083/84 so far",
-      "value": "Up 1.2%",
-      "note": "2,628.17 on 27 November 2026, from 2,597.80 at the start of the fiscal year",
-      "source_name": "Kathmandu Post: NEPSE week of 23 to 27 November 2026",
-      "source_url": "https://kathmandupost.com/money/2026/11/28/nepse-turnover-jumps-59-percent-but-index-makes-modest-gain"
+      "value": "Up 0.4%",
+      "note": "2,608.78 on 4 December 2026, from 2,597.80 at the start of the fiscal year",
+      "source_name": "Kathmandu Post: NEPSE week of 30 November to 4 December 2026",
+      "source_url": "https://kathmandupost.com/money/2026/12/05/nepse-loses-ground-as-trading-activity-weakens"
      },
      {
       "label": "NEPSE, FY 2082/83",
@@ -1035,8 +1035,8 @@
     "tab_label": "Open the NEPSE tab",
     "sources": [
      {
-      "name": "Kathmandu Post: NEPSE week of 23 to 27 November 2026",
-      "url": "https://kathmandupost.com/money/2026/11/28/nepse-turnover-jumps-59-percent-but-index-makes-modest-gain"
+      "name": "Kathmandu Post: NEPSE week of 30 November to 4 December 2026",
+      "url": "https://kathmandupost.com/money/2026/12/05/nepse-loses-ground-as-trading-activity-weakens"
      }
     ]
    },
@@ -1082,7 +1082,7 @@
   ]
  },
  "growth": {
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-06",
   "note": "Ranked by how strongly the latest official figures point to growth. These are directions to explore, not profit estimates.",
   "items": [
    {
@@ -1117,15 +1117,15 @@
     "level": "strong",
     "sector": "energy",
     "name": "Energy and the electric switch",
-    "value": "Rs 16.15 arba",
-    "label": "Electricity exports in the first three months of FY 2083/84, despite flood damage; about 1,179 MW approved for export to India",
+    "value": "Rs 20.48 arba",
+    "label": "Electricity exports in the first four months of FY 2083/84, up 14.3% on a year earlier despite flood damage",
     "ideas": [
      "Solar installation",
      "Electrical contracting",
      "Electric cooking and appliance sales"
     ],
-    "source_name": "Rising Nepal: electricity exports in Ashoj (NEA)",
-    "source_url": "https://risingnepaldaily.com/news/88042"
+    "source_name": "Kathmandu Post: electricity exports in the first four months of FY 2026/27 (NEA)",
+    "source_url": "https://kathmandupost.com/money/2026/11/29/despite-floods-nepal-exported-electricity-worth-rs20-48-billion-in-four-months"
    },
    {
     "level": "strong",
@@ -1159,14 +1159,14 @@
     "level": "moderate",
     "sector": "tourism",
     "name": "Tourism",
-    "value": "1,32,814",
-    "label": "Foreign tourists in October 2026, up 3.4% on a year earlier; the US overtook India as the largest market",
+    "value": "1,24,008",
+    "label": "Foreign tourists in November 2026, up 6.4% on a year earlier; 11,22,742 from January to November, up 5.9%",
     "ideas": [
      "Homestays",
      "Guiding for Southeast Asian visitors"
     ],
-    "source_name": "Rising Nepal: October 2026 tourist arrivals (Nepal Tourism Board)",
-    "source_url": "https://risingnepaldaily.com/news/88375"
+    "source_name": "OnlineKhabar: tourist arrivals to November 2026 (Nepal Tourism Board)",
+    "source_url": "https://english.onlinekhabar.com/nepal-receives-1-12-million-tourists.html"
    },
    {
     "level": "moderate",
@@ -1236,13 +1236,13 @@
     "level": "caution",
     "sector": "investing",
     "name": "Shares",
-    "value": "+1.2%",
-    "label": "NEPSE so far in FY 2083/84 (2,628.17 on 27 November), after −7.05% in FY 2082/83",
+    "value": "+0.4%",
+    "label": "NEPSE so far in FY 2083/84 (2,608.78 on 4 December), after −7.05% in FY 2082/83",
     "ideas": [
      "Treat shares as long-term saving"
     ],
-    "source_name": "Kathmandu Post: NEPSE week of 23 to 27 November 2026",
-    "source_url": "https://kathmandupost.com/money/2026/11/28/nepse-turnover-jumps-59-percent-but-index-makes-modest-gain"
+    "source_name": "Kathmandu Post: NEPSE week of 30 November to 4 December 2026",
+    "source_url": "https://kathmandupost.com/money/2026/12/05/nepse-loses-ground-as-trading-activity-weakens"
    }
   ]
  },

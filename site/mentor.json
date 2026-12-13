@@ -431,7 +431,7 @@
   }
  ],
  "sectors": {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-13",
   "note": "Sector guides show what it takes to start and the key public numbers. They give no profit estimate, because profit depends on the exact product, place and owner. Registration steps are summarised from official offices and advisers' guides; check the current rules and fees with the office before you apply.",
   "items": [
    {
@@ -1008,10 +1008,10 @@
     "numbers": [
      {
       "label": "NEPSE, FY 2083/84 so far",
-      "value": "Up 0.4%",
-      "note": "2,608.78 on 4 December 2026, from 2,597.80 at the start of the fiscal year",
-      "source_name": "Kathmandu Post: NEPSE week of 30 November to 4 December 2026",
-      "source_url": "https://kathmandupost.com/money/2026/12/05/nepse-loses-ground-as-trading-activity-weakens"
+      "value": "Down 0.2%",
+      "note": "2,591.50 on 11 December 2026, from 2,597.80 at the start of the fiscal year",
+      "source_name": "Kathmandu Post: NEPSE week of 7 to 11 December 2026",
+      "source_url": "https://kathmandupost.com/money/2026/12/12/nepse-slips-below-2-600-as-turnover-drops-and-selling-pressure-persists"
      },
      {
       "label": "NEPSE, FY 2082/83",
@@ -1035,8 +1035,8 @@
     "tab_label": "Open the NEPSE tab",
     "sources": [
      {
-      "name": "Kathmandu Post: NEPSE week of 30 November to 4 December 2026",
-      "url": "https://kathmandupost.com/money/2026/12/05/nepse-loses-ground-as-trading-activity-weakens"
+      "name": "Kathmandu Post: NEPSE week of 7 to 11 December 2026",
+      "url": "https://kathmandupost.com/money/2026/12/12/nepse-slips-below-2-600-as-turnover-drops-and-selling-pressure-persists"
      }
     ]
    },
@@ -1082,7 +1082,7 @@
   ]
  },
  "growth": {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-13",
   "note": "Ranked by how strongly the latest official figures point to growth. These are directions to explore, not profit estimates.",
   "items": [
    {
@@ -1236,13 +1236,13 @@
     "level": "caution",
     "sector": "investing",
     "name": "Shares",
-    "value": "+0.4%",
-    "label": "NEPSE so far in FY 2083/84 (2,608.78 on 4 December), after −7.05% in FY 2082/83",
+    "value": "−0.2%",
+    "label": "NEPSE so far in FY 2083/84 (2,591.50 on 11 December, a two-month low), after −7.05% in FY 2082/83",
     "ideas": [
      "Treat shares as long-term saving"
     ],
-    "source_name": "Kathmandu Post: NEPSE week of 30 November to 4 December 2026",
-    "source_url": "https://kathmandupost.com/money/2026/12/05/nepse-loses-ground-as-trading-activity-weakens"
+    "source_name": "Kathmandu Post: NEPSE week of 7 to 11 December 2026",
+    "source_url": "https://kathmandupost.com/money/2026/12/12/nepse-slips-below-2-600-as-turnover-drops-and-selling-pressure-persists"
    }
   ]
  },

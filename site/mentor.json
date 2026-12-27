@@ -1020,8 +1020,8 @@
      {
       "label": "NEPSE, FY 2083/84 so far",
       "value": "Down 0.9%",
-      "note": "2,573.58 in the week to 24 December 2026, from 2,597.80 at the start of the fiscal year",
-      "source_name": "Kathmandu Post: NEPSE week to 24 December 2026",
+      "note": "2,573.58 on 23 December 2026, from 2,597.80 at the start of the fiscal year",
+      "source_name": "Kathmandu Post: NEPSE week of 21 to 23 December 2026",
       "source_url": "https://kathmandupost.com/money/2026/12/26/commercial-banks-emerge-as-investors-shift-away-from-hydropower-stocks"
      },
      {
@@ -1046,7 +1046,7 @@
     "tab_label": "Open the NEPSE tab",
     "sources": [
      {
-      "name": "Kathmandu Post: NEPSE week to 24 December 2026",
+      "name": "Kathmandu Post: NEPSE week of 21 to 23 December 2026",
       "url": "https://kathmandupost.com/money/2026/12/26/commercial-banks-emerge-as-investors-shift-away-from-hydropower-stocks"
      }
     ]
@@ -1248,11 +1248,11 @@
     "sector": "investing",
     "name": "Shares",
     "value": "−0.9%",
-    "label": "NEPSE so far in FY 2083/84 (2,573.58 in the week to 24 December), after −7.05% in FY 2082/83",
+    "label": "NEPSE so far in FY 2083/84 (2,573.58 on 23 December), after −7.05% in FY 2082/83",
     "ideas": [
      "Treat shares as long-term saving"
     ],
-    "source_name": "Kathmandu Post: NEPSE week to 24 December 2026",
+    "source_name": "Kathmandu Post: NEPSE week of 21 to 23 December 2026",
     "source_url": "https://kathmandupost.com/money/2026/12/26/commercial-banks-emerge-as-investors-shift-away-from-hydropower-stocks"
    }
   ]

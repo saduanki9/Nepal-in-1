@@ -431,7 +431,7 @@
   }
  ],
  "sectors": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-27",
   "note": "Sector guides show what it takes to start and the key public numbers. They give no profit estimate, because profit depends on the exact product, place and owner. Registration steps are summarised from official offices and advisers' guides; check the current rules and fees with the office before you apply.",
   "items": [
    {
@@ -460,6 +460,13 @@
       "note": "Change in the first four months of FY 2083/84, while most other sectors borrowed more",
       "source_name": "Nepal Rastra Bank: macroeconomic situation, four months of 2026/27",
       "source_url": "https://www.nrb.org.np/red/current-macroeconomic-and-financial-situation-english-based-on-four-months-data-of-2026-27/"
+     },
+     {
+      "label": "Paddy harvest, FY 2083/84",
+      "value": "60.7 lakh tonnes",
+      "note": "Projected record, up 6.48% on last year, with a record 4.32 tonnes a hectare on 14 lakh hectares",
+      "source_name": "Kathmandu Post: paddy harvest forecast (Ministry of Agriculture and Livestock Development)",
+      "source_url": "https://kathmandupost.com/money/2026/12/21/nepal-s-paddy-harvest-set-to-hit-record-6-07-million-tonnes"
      }
     ],
     "start": [
@@ -483,6 +490,10 @@
      {
       "name": "Nepal Rastra Bank: macroeconomic situation, four months of 2026/27",
       "url": "https://www.nrb.org.np/red/current-macroeconomic-and-financial-situation-english-based-on-four-months-data-of-2026-27/"
+     },
+     {
+      "name": "Kathmandu Post: paddy harvest forecast (Ministry of Agriculture and Livestock Development)",
+      "url": "https://kathmandupost.com/money/2026/12/21/nepal-s-paddy-harvest-set-to-hit-record-6-07-million-tonnes"
      }
     ]
    },
@@ -1008,10 +1019,10 @@
     "numbers": [
      {
       "label": "NEPSE, FY 2083/84 so far",
-      "value": "Down 1.0%",
-      "note": "2,571.38 on 18 December 2026, from 2,597.80 at the start of the fiscal year",
-      "source_name": "Kathmandu Post: NEPSE week of 14 to 18 December 2026",
-      "source_url": "https://kathmandupost.com/money/2026/12/19/nepse-struggles-for-direction-as-investors-pull-back"
+      "value": "Down 0.9%",
+      "note": "2,573.58 on 23 December 2026, from 2,597.80 at the start of the fiscal year",
+      "source_name": "Kathmandu Post: NEPSE week of 21 to 23 December 2026",
+      "source_url": "https://kathmandupost.com/money/2026/12/26/commercial-banks-emerge-as-investors-shift-away-from-hydropower-stocks"
      },
      {
       "label": "NEPSE, FY 2082/83",
@@ -1035,8 +1046,8 @@
     "tab_label": "Open the NEPSE tab",
     "sources": [
      {
-      "name": "Kathmandu Post: NEPSE week of 14 to 18 December 2026",
-      "url": "https://kathmandupost.com/money/2026/12/19/nepse-struggles-for-direction-as-investors-pull-back"
+      "name": "Kathmandu Post: NEPSE week of 21 to 23 December 2026",
+      "url": "https://kathmandupost.com/money/2026/12/26/commercial-banks-emerge-as-investors-shift-away-from-hydropower-stocks"
      }
     ]
    },
@@ -1082,7 +1093,7 @@
   ]
  },
  "growth": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-27",
   "note": "Ranked by how strongly the latest official figures point to growth. These are directions to explore, not profit estimates.",
   "items": [
    {
@@ -1236,13 +1247,13 @@
     "level": "caution",
     "sector": "investing",
     "name": "Shares",
-    "value": "−1.0%",
-    "label": "NEPSE so far in FY 2083/84 (2,571.38 on 18 December), after −7.05% in FY 2082/83",
+    "value": "−0.9%",
+    "label": "NEPSE so far in FY 2083/84 (2,573.58 on 23 December), after −7.05% in FY 2082/83",
     "ideas": [
      "Treat shares as long-term saving"
     ],
-    "source_name": "Kathmandu Post: NEPSE week of 14 to 18 December 2026",
-    "source_url": "https://kathmandupost.com/money/2026/12/19/nepse-struggles-for-direction-as-investors-pull-back"
+    "source_name": "Kathmandu Post: NEPSE week of 21 to 23 December 2026",
+    "source_url": "https://kathmandupost.com/money/2026/12/26/commercial-banks-emerge-as-investors-shift-away-from-hydropower-stocks"
    }
   ]
  },
